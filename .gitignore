@@ -1,0 +1,16 @@
+.venv/
+.uv-cache/
+.cache/
+.superpowers/
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+*.pyc
+*.pt
+*.pth
+.env
+.uv-install.log
