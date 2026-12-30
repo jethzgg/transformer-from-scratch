@@ -10,7 +10,9 @@ The final decoder layer gives *xanh* its largest average attention weight on *bl
 
 ## Run it on CPU
 
-Use Python 3.13. From the repository root on macOS or Linux, create an isolated environment and start the demo.
+Use Python 3.13. On macOS the pinned [PyTorch 2.16.0 wheel](https://pypi.org/project/torch/2.16.0/#files) for standard CPython 3.13 requires Apple Silicon and macOS 14 or later. The reference run used macOS on Apple Silicon. Linux and Windows have not been tested here.
+
+From the repository root on macOS or Linux, create an isolated environment and start the demo.
 
 ```bash
 python3.13 -m venv .venv
